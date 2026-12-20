@@ -6,7 +6,7 @@ import { site, socials } from "@/data/site";
 
 export function Contact() {
   return (
-    <section id="contact" aria-labelledby="contact-heading" className="py-20 sm:py-28">
+    <section id="contact" aria-labelledby="contact-heading" className="py-16 sm:py-20">
       <Container>
         <div data-reveal className="relative overflow-hidden rounded-3xl border border-border bg-card px-6 py-14 text-center shadow-sm sm:px-12 sm:py-20">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-0">
