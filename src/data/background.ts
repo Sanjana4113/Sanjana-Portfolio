@@ -62,6 +62,12 @@ export const education: Education[] = [
 ];
 
 export const certificates = [
+  {
+    year: "2025",
+    title: "Conference paper, ICIAS 2025",
+    detail: "IoT-Enabled Intravenous Therapy System: Flow Control, Backflow Prevention, and Automated Alerts",
+  },
+  { year: "2025", title: "KSCST student project grant", detail: "Karnataka State Council for Science and Technology" },
   { year: "2025", title: "Hack-A-League 3.0", detail: "24-hour national-level hackathon" },
   { year: "2024", title: "Deep Learning Certification", detail: "Global Academy of Technology, Bengaluru" },
   { year: "2023", title: "Java Programming", detail: "Virtual internship, CodSoft" },

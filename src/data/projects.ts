@@ -28,17 +28,18 @@ export const projects: Project[] = [
   {
     slug: "iot-iv-therapy",
     title: "IoT-Enabled Intravenous Therapy System",
-    subtitle: "Bachelor's final project",
+    subtitle: "Published at ICIAS 2025 · KSCST-funded",
     description:
-      "An ESP32-based IV monitoring system that makes intravenous therapy safer through automated control and real-time remote monitoring.",
+      "A smart IV drip controller that measures the drip rate, adjusts flow automatically, detects blood backflow and alerts staff before a bottle runs dry. My bachelor's final-year team project.",
     highlights: [
-      "Sensor-based drip-rate measurement with automated flow control and backflow detection",
-      "GSM-based SMS alerts to notify staff of critical events",
-      "Flutter mobile app with Firebase for live monitoring and remote valve control",
+      "Closed-loop flow control: laser and LDR drop counting drives a NEMA 17 stepper valve",
+      "Colour-sensor backflow detection with automatic shut-off, plus SIM800L SMS alerts",
+      "Flutter app with Firebase Realtime Database for remote setup, live monitoring and notifications",
     ],
-    stack: ["ESP32", "Sensors", "Flutter", "Firebase", "GSM"],
+    stack: ["ESP32", "C++ (Arduino)", "Flutter", "Firebase", "GSM", "Stepper control"],
     categories: ["IoT"],
     period: "Oct 2024 – May 2025",
+    repo: gh("IoT-IV-Therapy-System"),
     featured: true,
   },
   {
