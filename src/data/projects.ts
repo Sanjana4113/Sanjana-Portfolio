@@ -30,11 +30,12 @@ export const projects: Project[] = [
     title: "IoT-Enabled Intravenous Therapy System",
     subtitle: "Published at ICIAS 2025 · KSCST-funded",
     description:
-      "A smart IV drip controller that measures the drip rate, adjusts flow automatically, detects blood backflow and alerts staff before a bottle runs dry. My bachelor's final-year team project.",
+      "A smart IV drip controller that measures the drip rate, adjusts flow automatically, detects blood backflow and alerts staff before a bottle runs dry. My bachelor's final-year team project, where I led the hardware integration and firmware.",
     highlights: [
       "Closed-loop flow control: laser and LDR drop counting drives a NEMA 17 stepper valve",
       "Colour-sensor backflow detection with automatic shut-off, plus SIM800L SMS alerts",
       "Flutter app with Firebase Realtime Database for remote setup, live monitoring and notifications",
+      "My role: wired the ESP32 to the sensors, stepper driver and GSM module and wrote the firmware that runs them",
     ],
     stack: ["ESP32", "C++ (Arduino)", "Flutter", "Firebase", "GSM", "Stepper control"],
     categories: ["IoT"],
