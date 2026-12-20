@@ -109,6 +109,7 @@ export const projects: Project[] = [
     stack: ["React", "Express", "MongoDB", "JWT", "Tailwind CSS"],
     categories: ["Web"],
     repo: gh("Task-Management-App"),
+    demo: "https://taskflow-sanjana-bh.vercel.app",
   },
   {
     slug: "java-cfg",
