@@ -55,6 +55,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "MongoDB", "NextAuth", "Tailwind CSS", "Vercel Cron"],
     categories: ["Web"],
     repo: gh("Expense-Management"),
+    demo: "https://expense-ledgerly.vercel.app",
     featured: true,
   },
   {
