@@ -13,6 +13,7 @@ export const site = {
   email: "sanjanabh2003@gmail.com",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sanjana-bh.vercel.app",
   resumePath: "/Sanjana_Basoor_Hemanth_Kumar_CV.pdf",
+  photoPath: "/sanjana-profile.jpg",
   keywords: [
     "Sanjana Basoor Hemanth Kumar",
     "Sanjana B H",
