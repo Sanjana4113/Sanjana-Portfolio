@@ -41,24 +41,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "signature-forgery",
-    title: "Signature Forgery Detection",
-    subtitle: "Deep learning for signature verification",
-    description:
-      "Benchmarked transfer-learning models against a custom convolutional neural network to distinguish genuine signatures from forgeries.",
-    highlights: [
-      "Compared ResNet50, VGG16, VGG19 and a custom CNN on the same dataset",
-      "Custom CNN reached 99.2% accuracy; VGG16 was the best pretrained model at 98.6%",
-      "End-to-end pipeline covering preprocessing, training and evaluation",
-    ],
-    stack: ["Python", "TensorFlow / Keras", "CNN", "ResNet50", "VGG16/19"],
-    categories: ["AI & ML"],
-    period: "Mar 2024 – May 2024",
-    repo: gh("SignatureForgery-Detection"),
-    metric: { value: "99.2%", label: "accuracy" },
-    featured: true,
-  },
-  {
     slug: "ledgerly",
     title: "Ledgerly",
     subtitle: "Personal finance tracker with bank sync",
@@ -88,6 +70,24 @@ export const projects: Project[] = [
     stack: ["React", "MongoDB Atlas", "WebRTC", "Serverless APIs", "Vercel"],
     categories: ["Web"],
     repo: gh("Chat_app"),
+    featured: true,
+  },
+  {
+    slug: "signature-forgery",
+    title: "Signature Forgery Detection",
+    subtitle: "Deep learning for signature verification",
+    description:
+      "Benchmarked transfer-learning models against a custom convolutional neural network to distinguish genuine signatures from forgeries.",
+    highlights: [
+      "Compared ResNet50, VGG16, VGG19 and a custom CNN on the same dataset",
+      "Custom CNN reached 99.2% accuracy; VGG16 was the best pretrained model at 98.6%",
+      "End-to-end pipeline covering preprocessing, training and evaluation",
+    ],
+    stack: ["Python", "TensorFlow / Keras", "CNN", "ResNet50", "VGG16/19"],
+    categories: ["AI & ML"],
+    period: "Mar 2024 – May 2024",
+    repo: gh("SignatureForgery-Detection"),
+    metric: { value: "99.2%", label: "accuracy" },
     featured: true,
   },
   {
