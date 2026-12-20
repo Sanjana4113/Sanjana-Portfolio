@@ -14,7 +14,7 @@ type SectionProps = {
 export function Section({ id, eyebrow, title, intro, children, className = "" }: SectionProps) {
   const headingId = `${id}-heading`;
   return (
-    <section id={id} aria-labelledby={headingId} className={`py-20 sm:py-28 ${className}`}>
+    <section id={id} aria-labelledby={headingId} className={`py-16 sm:py-20 ${className}`}>
       <Container>
         <header data-reveal className="mb-12 max-w-2xl">
           <p className="font-mono text-sm font-medium uppercase tracking-widest text-accent">{eyebrow}</p>
