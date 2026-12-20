@@ -1,6 +1,7 @@
 /**
  * Projects shown in the Projects section.
  * `featured` projects appear as large cards; the rest appear in the grid below.
+ * Set `demo` to a project's live website: the whole card then links to it.
  */
 
 export const projectCategories = ["All", "Web", "AI & ML", "IoT", "Java & Tools"] as const;
@@ -98,6 +99,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Auth.js", "MongoDB", "Streaming"],
     categories: ["Web", "AI & ML"],
     repo: gh("NVIDIA-Chat"),
+    demo: "https://nvidia-chat.vercel.app",
   },
   {
     slug: "taskflow",
