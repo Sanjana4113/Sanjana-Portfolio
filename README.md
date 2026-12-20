@@ -9,6 +9,15 @@ Personal portfolio of **Sanjana Basoor Hemanth Kumar**, M.Sc. Computer Science s
 - [Lucide](https://lucide.dev) icons
 - Statically rendered, deployable to Vercel with zero configuration
 
+## Features
+
+- Sections for about, experience, projects, skills, education and contact
+- Light and dark themes that follow the system setting and remember the visitor's choice
+- Filterable project grid with links to source code
+- Responsive layout, keyboard navigation, skip link and reduced-motion support
+- SEO: metadata, Open Graph image, structured data (schema.org Person), sitemap and robots.txt
+- Security headers configured in `next.config.ts`
+
 ## Getting started
 
 Requires Node.js 20.9 or newer.

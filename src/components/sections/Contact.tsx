@@ -8,7 +8,7 @@ export function Contact() {
   return (
     <section id="contact" aria-labelledby="contact-heading" className="py-20 sm:py-28">
       <Container>
-        <div className="relative overflow-hidden rounded-3xl border border-border bg-card px-6 py-14 text-center shadow-sm sm:px-12 sm:py-20">
+        <div data-reveal className="relative overflow-hidden rounded-3xl border border-border bg-card px-6 py-14 text-center shadow-sm sm:px-12 sm:py-20">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-0">
             <div className="absolute -top-24 left-1/2 h-64 w-[40rem] -translate-x-1/2 rounded-full bg-accent/15 blur-3xl" />
           </div>
