@@ -11,7 +11,7 @@ export const site = {
   tagline: "M.Sc. Computer Science student at Paderborn University building fast, accessible web applications.",
   location: "Paderborn, Germany",
   email: "sanjanabh2003@gmail.com",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sanjana-portfolio.vercel.app",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sanjana-bh.vercel.app",
   resumePath: "/Sanjana_Basoor_Hemanth_Kumar_CV.pdf",
   keywords: [
     "Sanjana Basoor Hemanth Kumar",
