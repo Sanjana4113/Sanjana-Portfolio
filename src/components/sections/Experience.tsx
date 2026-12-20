@@ -12,14 +12,14 @@ export function Experience() {
       intro="Hands-on industry experience building production web interfaces with modern frontend frameworks."
       className="bg-card/50"
     >
-      <ol className="relative space-y-10 border-l border-border pl-8 sm:pl-10">
+      <ol className="relative space-y-10 border-l border-border pl-6 sm:pl-10">
         {experience.map((job) => (
           <li key={`${job.company}-${job.period}`} className="relative">
             <span
               aria-hidden="true"
-              className="absolute -left-[calc(2rem+0.5rem+1px)] top-1.5 grid size-4 place-items-center rounded-full border-2 border-accent bg-background sm:-left-[calc(2.5rem+0.5rem+1px)]"
+              className="absolute -left-[calc(1.5rem+0.5rem+1px)] top-1.5 grid size-4 place-items-center rounded-full border-2 border-accent bg-background sm:-left-[calc(2.5rem+0.5rem+1px)]"
             />
-            <article className="rounded-2xl border border-border bg-card p-6 shadow-sm transition-shadow hover:shadow-md sm:p-8">
+            <article className="rounded-2xl border border-border bg-card p-5 shadow-sm transition-shadow hover:shadow-md sm:p-8">
               <header className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                 <div>
                   <h3 className="font-display text-xl font-semibold">{job.role}</h3>
