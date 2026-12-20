@@ -25,38 +25,6 @@ const gh = (repo: string) => `https://github.com/Sanjana4113/${repo}`;
 
 export const projects: Project[] = [
   {
-    slug: "ledgerly",
-    title: "Ledgerly",
-    subtitle: "Personal finance tracker with bank sync",
-    description:
-      "A full-stack expense tracker that lets users record spending, sign in securely and import transactions directly from their bank accounts.",
-    highlights: [
-      "Email/password and Google sign-in; passwords stored as salted scrypt hashes",
-      "Read-only bank transaction import via Enable Banking's Account Information API, with de-duplication",
-      "Daily background sync with a secured Vercel Cron job, plus an admin portal for access management",
-    ],
-    stack: ["Next.js", "TypeScript", "MongoDB", "NextAuth", "Tailwind CSS", "Vercel Cron"],
-    categories: ["Web"],
-    repo: gh("Expense-Management"),
-    featured: true,
-  },
-  {
-    slug: "realtime-chat",
-    title: "Real-Time Chat Application",
-    subtitle: "Messaging with audio and video calls",
-    description:
-      "A full-stack chat platform with private messaging, custom rooms, user profiles, notifications and browser-based audio and video calls.",
-    highlights: [
-      "Peer-to-peer audio and video calls with WebRTC, using MongoDB for short-lived call signalling",
-      "Private direct messages plus public rooms that expire automatically after 12 hours",
-      "Registered profiles with display name, colour and avatar; browser notifications for messages and calls",
-    ],
-    stack: ["React", "MongoDB Atlas", "WebRTC", "Serverless APIs", "Vercel"],
-    categories: ["Web"],
-    repo: gh("Chat_app"),
-    featured: true,
-  },
-  {
     slug: "iot-iv-therapy",
     title: "IoT-Enabled Intravenous Therapy System",
     subtitle: "Bachelor's final project",
@@ -88,6 +56,38 @@ export const projects: Project[] = [
     period: "Mar 2024 – May 2024",
     repo: gh("SignatureForgery-Detection"),
     metric: { value: "99.2%", label: "accuracy" },
+    featured: true,
+  },
+  {
+    slug: "ledgerly",
+    title: "Ledgerly",
+    subtitle: "Personal finance tracker with bank sync",
+    description:
+      "A full-stack expense tracker that lets users record spending, sign in securely and import transactions directly from their bank accounts.",
+    highlights: [
+      "Email/password and Google sign-in; passwords stored as salted scrypt hashes",
+      "Read-only bank transaction import via Enable Banking's Account Information API, with de-duplication",
+      "Daily background sync with a secured Vercel Cron job, plus an admin portal for access management",
+    ],
+    stack: ["Next.js", "TypeScript", "MongoDB", "NextAuth", "Tailwind CSS", "Vercel Cron"],
+    categories: ["Web"],
+    repo: gh("Expense-Management"),
+    featured: true,
+  },
+  {
+    slug: "realtime-chat",
+    title: "Real-Time Chat Application",
+    subtitle: "Messaging with audio and video calls",
+    description:
+      "A full-stack chat platform with private messaging, custom rooms, user profiles, notifications and browser-based audio and video calls.",
+    highlights: [
+      "Peer-to-peer audio and video calls with WebRTC, using MongoDB for short-lived call signalling",
+      "Private direct messages plus public rooms that expire automatically after 12 hours",
+      "Registered profiles with display name, colour and avatar; browser notifications for messages and calls",
+    ],
+    stack: ["React", "MongoDB Atlas", "WebRTC", "Serverless APIs", "Vercel"],
+    categories: ["Web"],
+    repo: gh("Chat_app"),
     featured: true,
   },
   {
