@@ -51,7 +51,7 @@ export function Education() {
           <section aria-labelledby="certificates-heading" className="rounded-2xl border border-border bg-card p-6 shadow-sm">
             <h3 id="certificates-heading" className="flex items-center gap-2 font-display text-lg font-semibold">
               <Award className="size-5 text-accent" aria-hidden="true" />
-              Certificates & hackathons
+              Publications & achievements
             </h3>
             <ul className="mt-4 space-y-4">
               {certificates.map((cert) => (
